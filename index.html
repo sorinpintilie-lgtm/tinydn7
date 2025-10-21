@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complex Rezidențial Ecologic - Viitor Verde</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-green': '#2ecc71',
+                        'dark-green': '#27ae60',
+                        'light-green': '#a8e6cf',
+                        'accent-green': '#00b894',
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌿</span>
+                <span class="logo-text">EcoComplex</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#acasa" class="nav-link active">Acasă</a></li>
+                <li><a href="#despre" class="nav-link">Despre</a></li>
+                <li><a href="parcels.html" class="nav-link">Parcele</a></li>
+                <li><a href="#avantaje" class="nav-link">Avantaje</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="acasa" class="hero-new">
+        <div class="hero-green-section">
+            <div class="hero-content-wrapper">
+                <h1 class="hero-title-new">Trăiește Verde,<br>Trăiește Sustenabil</h1>
+                <p class="hero-subtitle-new">Complex rezidențial ecologic cu energie verde și design modern</p>
+                <div class="hero-buttons-new">
+                    <a href="parcels.html" class="btn-new btn-primary-new">Explorează Parcelele</a>
+                    <a href="#despre" class="btn-new btn-secondary-new">Află Mai Mult</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image-section">
+            <svg class="hero-wave" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+                <path d="
+                    M 0,0
+                    L 1000,0
+                    L 1000,100
+                    C 10000,200 9000,00 900,90
+                    C 325,100 303,200 300,400
+                    C 300,550 450,650 500,700
+                    C 550,750 600,850 500,950
+                    C 450,980 350,990 200,1000
+                    L 0,1000
+                    L 0,0
+                    Z
+                "
+                fill="#2ecc71"
+                stroke="none"/>
+            </svg>
+            <div class="hero-glass-overlay"></div>
+            <img src="modern-house-cottage-in-the-mountains-with-solar-p-2025-01-16-23-02-41-utc.jpg" alt="Modern Eco House" class="hero-img">
+        </div>
+        <div class="scroll-indicator-new">
+            <span class="text-white text-sm">Derulează</span>
+            <div class="scroll-arrow-new"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="despre" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Despre Proiect</h2>
+                <p class="section-subtitle">Un complex rezidențial care redefinește viața ecologică</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">🌱</div>
+                    <h3>100% Energie Verde</h3>
+                    <p>Panouri solar fotovoltaice și sisteme de energie regenerabilă pentru fiecare locuință</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">♻️</div>
+                    <h3>Sustenabilitate</h3>
+                    <p>Materiale ecologice, sisteme de reciclare și gestionare eficientă a resurselor</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🏡</div>
+                    <h3>Design Modern</h3>
+                    <p>Arhitectură contemporană care îmbină estetica cu funcționalitatea ecologică</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🌳</div>
+                    <h3>Spații Verzi</h3>
+                    <p>Grădini comunitare, parcuri și zone de recreere în mijlocul naturii</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="avantaje" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Avantaje Ecologice</h2>
+                <p class="section-subtitle">De ce să alegi complexul nostru verde</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-number">01</div>
+                    <h3>Economii la Energie</h3>
+                    <p>Reducere cu până la 80% a costurilor energetice prin sisteme fotovoltaice</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">02</div>
+                    <h3>Calitate a Aerului</h3>
+                    <p>Spații verzi extinse pentru aer curat și un mediu sănătos</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">03</div>
+                    <h3>Comunitate Verde</h3>
+                    <p>Vecini cu aceleași valori ecologice și stil de viață sustenabil</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">04</div>
+                    <h3>Investiție Inteligentă</h3>
+                    <p>Valoare crescută în timp datorită standardelor ecologice superioare</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contactează-ne</h2>
+                <p class="section-subtitle">Suntem aici să răspundem la toate întrebările tale</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>+40 XXX XXX XXX</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contact@ecocomplex.ro</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Locație</h4>
+                            <p>Vezi pe hartă</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Nume" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="tel" placeholder="Telefon" required>
+                        <textarea placeholder="Mesaj" rows="4" required></textarea>
+                        <button type="submit" class="btn btn-primary">Trimite Mesaj</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">🌿</span>
+                    <span class="logo-text">EcoComplex</span>
+                </div>
+                <p>&copy; 2024 EcoComplex. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
